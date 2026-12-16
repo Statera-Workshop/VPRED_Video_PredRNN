@@ -11,7 +11,7 @@ Part of the *Physical AI* model library of **Statera-Workshop** (PAI-SG Phase 1)
 | Metric | test MSE = **0.0064** (reference: chance / trivial baseline = 0.0811) |
 | Training loss, first 10 % → last 10 % | 0.0166 → 0.00518 |
 | Compute | 0.292 GPU-h on one RTX 4090, seed 777 |
-| Seed repeats (778-781) | 1/1 pass |
+| Seed repeats (778-781) | 4/4 pass |
 
 ![training loss](results/curve.png)
 
